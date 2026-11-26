@@ -73,7 +73,7 @@ export const DEFAULT_PROFILE: TradingProfile = {
   account_type: "standard",
   default_risk_pct: 1,
   max_daily_loss_pct: 3,
-  updated_at: new Date().toISOString(),
+  updated_at: "",
 };
 
 export const SESSION_OPTIONS: { value: MarketSession; label: string }[] = [
